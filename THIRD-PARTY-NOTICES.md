@@ -10,9 +10,10 @@ repository, linked here.
 
 | Component | Version | Licence | Where it is used | Licence text |
 |---|---|---|---|---|
-| [FFmpeg](https://ffmpeg.org) (libavcodec, libavutil; on Windows also libavformat, libswscale, libswresample; on Android also libswresample) | 7.1.5 | LGPL 2.1 or later | Seek previews: only the H.264 and HEVC decoders (webOS: `lib/libavcodec.so.61`, `lib/libavutil.so.59`). On Android the sound the device cannot decode itself, only the sound decoders (DTS, TrueHD, Dolby Digital, FLAC, ALAC, Vorbis, Opus: `lib/<abi>/libavcodec.so`, `libswresample.so`, `libavutil.so` in the APK, the notice in `assets/ffmpeg`). On Windows the whole player: demuxers, HTTP(S) and HLS, video, audio and text-subtitle decoders (the `av*-*.dll` and `sw*-*.dll` beside `Cuelight.exe`). No GPL or nonfree parts; unmodified, shared libraries you may replace with your own build of the same version. Where to get its source, and the scripts it was built with, are in the `ffmpeg` folder beside them | [COPYING.LGPLv2.1](https://git.ffmpeg.org/gitweb/ffmpeg.git/blob/refs/heads/release/7.1:/COPYING.LGPLv2.1) |
+| [FFmpeg](https://ffmpeg.org) (libavcodec, libavutil; on Windows also libavformat, libswscale, libswresample; on Android also libswresample) | 7.1.6 | LGPL 2.1 or later | Seek previews: only the H.264 and HEVC decoders (webOS: `lib/libavcodec.so.61`, `lib/libavutil.so.59`). On Android the sound the device cannot decode itself, only the sound decoders (DTS, TrueHD, Dolby Digital, FLAC, ALAC, Vorbis, Opus: `lib/<abi>/libavcodec.so`, `libswresample.so`, `libavutil.so` in the APK, the notice in `assets/ffmpeg`). On Windows the whole player: demuxers, HTTP(S) and HLS, video, audio and text-subtitle decoders (the `av*-*.dll` and `sw*-*.dll` beside `Cuelight.exe`). No GPL or nonfree parts; unmodified, shared libraries you may replace with your own build of the same version. Where to get its source, and the scripts it was built with, are in the `ffmpeg` folder beside them | [COPYING.LGPLv2.1](https://git.ffmpeg.org/gitweb/ffmpeg.git/blob/refs/heads/release/7.1:/COPYING.LGPLv2.1) |
 | [QuickJS-ng](https://github.com/quickjs-ng/quickjs) | 0.18.0 | MIT | Runs the YouTube solver in a sandbox | `vendor/quickjs/LICENSE` |
 | [cJSON](https://github.com/DaveGamble/cJSON) | | MIT | JSON | header of `vendor/cJSON.h` |
+| [Monocypher](https://monocypher.org) (Loup Vaillant) | 4.0.3 | BSD-2-Clause or CC0 | Checks the signature on each update (Ed25519) | `vendor/monocypher/LICENCE.md` |
 | [QR Code generator](https://www.nayuki.io/page/qr-code-generator-library) (Project Nayuki) | | MIT | QR codes on screen | header of `vendor/qrcodegen.c` |
 | [stb_truetype, stb_image](https://github.com/nothings/stb) (Sean Barrett) | | Public domain or MIT | Fonts, images | end of each header in `vendor/` |
 | [libwebp](https://chromium.googlesource.com/webm/libwebp) (decoder) | 1.6.0 | BSD-3-Clause | WebP artwork | `vendor/libwebp/COPYING` |
@@ -26,7 +27,7 @@ repository, linked here.
 | Component | Version | Licence | Where it is used | Licence text |
 |---|---|---|---|---|
 | [SDL2](https://libsdl.org) | 2.30.9 | zlib | Window, input, audio (`SDLActivity`) | [LICENSE.txt](https://github.com/libsdl-org/SDL/blob/release-2.30.9/LICENSE.txt) |
-| [curl](https://curl.se) | 8.23.0 | curl (MIT-style) | HTTP | [COPYING](https://curl.se/docs/copyright.html) |
+| [curl](https://curl.se) | 8.24.0 | curl (MIT-style) | HTTP | [COPYING](https://curl.se/docs/copyright.html) |
 | [Mbed TLS](https://github.com/Mbed-TLS/mbedtls) | 3.6.8 | Apache 2.0 (chosen of Apache 2.0 or GPL 2.0+) | TLS for curl | [LICENSE](https://github.com/Mbed-TLS/mbedtls/blob/mbedtls-3.6.8/LICENSE) |
 | [AndroidX Media3](https://github.com/androidx/media) (ExoPlayer, HLS, DASH, UI) | 1.4.1 | Apache 2.0 | Video playback | [LICENSE](https://github.com/androidx/media/blob/release/LICENSE) |
 | [Media3 FFmpeg extension](https://github.com/androidx/media/tree/release/libraries/decoder_ffmpeg) (decoder_ffmpeg) | 1.4.1 | Apache 2.0 | Hands Media3 the sound FFmpeg decodes (`libffmpegJNI.so`; source in `deploy/android/ffmpeg`) | [LICENSE](https://github.com/androidx/media/blob/release/LICENSE) |
@@ -42,7 +43,7 @@ AndroidX parts), all under Apache 2.0.
 |---|---|---|---|---|
 | [SDL2](https://libsdl.org) (MSYS2 build) | 2.32.10 | zlib | Window, input, audio (`SDL2.dll`) | [LICENSE.txt](https://github.com/libsdl-org/SDL/blob/release-2.32.10/LICENSE.txt) |
 | [ANGLE](https://chromium.googlesource.com/angle/angle) (MSYS2 build) | 2.1.25748 | BSD-3-Clause | OpenGL ES over Direct3D (`libEGL.dll`, `libGLESv2.dll`) | [LICENSE](https://chromium.googlesource.com/angle/angle/+/refs/heads/main/LICENSE) |
-| [curl](https://curl.se) | 8.23.0 | curl (MIT-style) | HTTP, with Windows' own TLS (`libcurl.dll`) | [COPYING](https://curl.se/docs/copyright.html) |
+| [curl](https://curl.se) | 8.24.0 | curl (MIT-style) | HTTP, with Windows' own TLS (`libcurl.dll`) | [COPYING](https://curl.se/docs/copyright.html) |
 | [zlib](https://zlib.net) | 1.3 | zlib | Compressed data (`zlib1.dll`, and in FFmpeg) | [LICENSE](https://zlib.net/zlib_license.html) |
 | [dav1d](https://code.videolan.org/videolan/dav1d) (VideoLAN; MSYS2 build) | 1.5.4 | BSD-2-Clause | AV1 decoded on the processor, where the graphics card cannot; linked statically into FFmpeg | [COPYING](https://code.videolan.org/videolan/dav1d/-/blob/1.5.4/COPYING) |
 | GCC runtime (libgcc, libstdc++), [MinGW-w64 winpthreads](https://www.mingw-w64.org) | 16.2, 14.0 | GPL 3 with the GCC Runtime Library Exception; MIT and BSD | Loaded by ANGLE and the app (`libgcc_s_seh-1.dll`, `libstdc++-6.dll`, `libwinpthread-1.dll`) | [Runtime exception](https://www.gnu.org/licenses/gcc-exception-3.1.html), [winpthreads COPYING](https://sourceforge.net/p/mingw-w64/mingw-w64/ci/master/tree/mingw-w64-libraries/winpthreads/COPYING) |
