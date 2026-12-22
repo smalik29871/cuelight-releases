@@ -71,6 +71,11 @@ On a phone:
   watched titles can be hidden, and the addon order syncs with the account.
 - **Explore** any catalog by type, list and genre with an endless grid; **Library** with
   filters and sort; **Calendar** of upcoming and recent episodes of the series you follow.
+- **Live TV** rows for Canada and Pakistan: news channels (CBC News, Global News, CTV News,
+  CP24, CityNews, CPAC, The Weather Network, Radio-Canada Info, Noovo Info; PTV News, Geo News,
+  Dunya News, SAMAA TV, Express News, Aaj News, HUM News, BOL News) played from their own YouTube
+  live streams when they are on air. Switched on in Settings > Home rows. Live channels, from these
+  rows or any live TV addon, show LIVE instead of a timeline and are never saved to Continue Watching.
 - **Search** across every catalog addon that supports it, debounced as you type. The
   keyboard opens when you press OK on the search bar, with a QR code to type on your phone.
 - **Title pages** with logo, IMDb rating, genres, synopsis, cast (photos from the meta
